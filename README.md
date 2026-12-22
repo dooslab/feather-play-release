@@ -1,6 +1,9 @@
-# Feather Play
+<p align="center"><img src="images/icon.png" width="96" alt="Feather Play 아이콘"></p>
+<h1 align="center">Feather Play</h1>
+<p align="center">음악과 영상을 재생목록으로 관리하고 재생하는 Windows 미디어 플레이어. NAS · Nextcloud 같은 웹디스크(WebDAV)의 파일도 받아 두지 않고 바로 재생합니다. 무료</p>
+<p align="center"><a href="https://github.com/dooslab/feather-play-release/releases/latest"><b>내려받기</b></a> · <a href="#기능">기능</a> · <a href="#개인정보">개인정보</a></p>
 
-음악과 영상을 재생목록으로 관리하고 재생하는 Windows 미디어 플레이어입니다. NAS · Nextcloud 같은 웹디스크(WebDAV)에 있는 파일도 받아 두지 않고 바로 재생합니다.
+![재생목록과 재생 화면](images/main.png)
 
 ## 다운로드
 
