@@ -27,6 +27,18 @@ Windows 10 (2004 이상), Windows 11 x64
   - OneDrive 는 준비 중입니다
 - **웹디스크 (WebDAV)**: NAS · Nextcloud 같은 서버를 연결해 폴더를 둘러보고 바로 재생
 - 비밀번호와 로그인 토큰은 Windows 자격 증명 관리자에만 보관하고, 연결을 지우면 함께 지워집니다
+
+<table>
+<tr>
+<td width="50%"><img src="images/menu.png" alt="재생목록 + 메뉴: 파일 · 폴더 추가와 웹디스크 · 클라우드 연결"></td>
+<td width="50%"><img src="images/dropbox.png" alt="Dropbox 연결 창"></td>
+</tr>
+<tr>
+<td align="center">+ 메뉴: 파일 · 폴더 추가, 웹디스크 · 클라우드 연결</td>
+<td align="center">연결 창: 브라우저에서 계정으로 로그인</td>
+</tr>
+</table>
+
 - **단축키**: Space 재생/멈춤, ← → 5초, F 전체 화면, Esc 전체 화면 끝내기, Delete 목록에서 빼기
 - **업데이트**: 새 버전이 나오면 알려 주고, 앱 안에서 받아 설치합니다
 
